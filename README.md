@@ -1,15 +1,19 @@
-# hk-site-jargon
+# 香港地盤用語
 
-香港地盤用語 — phone-first HK engineering-site jargon dictionary.
+Phone-first public dictionary of Hong Kong engineering-site jargon.
 
-## Status: PREVIEW (not live)
+**Public URL:** https://justinksw.github.io/hk-site-jargon/
 
-The site shown on GitHub Pages is a **preview** build, not the production release.
+GitHub Pages serves the site from `docs/` on `main`. The app loads only `data.csv` from the same origin. Provenance files in the repository (`schema.md`, `sources.md`, `report.md`, `SUBSTANCE-REVIEW-v1.md`, `briefs/`, `mocks/`) are not fetched at runtime.
 
-| | |
-|---|---|
-| **Public URL** | https://justinksw.github.io/hk-site-jargon/ |
-| **Pages source** | Branch `preview-hk-site-jargon-v1`, directory `/docs` |
-| **Integration** | [PR #1](https://github.com/justinksw/hk-site-jargon/pull/1) is open and **not merged** |
+## Local development
 
-The default branch `main` currently holds only this repo metadata. The full site lives on `preview-hk-site-jargon-v1` until PR #1 is merged.
+From `docs/`:
+
+```bash
+python3 -m http.server 4173
+```
+
+Open http://127.0.0.1:4173/. Query parameters: `q`, `cat`, `char`, `term`, `id`, `sensitive`, `chars`.
+
+Do not change `data.csv` without a substance review.
