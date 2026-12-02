@@ -1,10 +1,12 @@
 # 香港地盤用語
 
-Phone-first public dictionary of Hong Kong engineering-site jargon. This branch is the preview build. The page keeps the 「預覽版本」 banner.
+Phone-first public dictionary of Hong Kong engineering-site jargon.
 
-The published site lives in `docs/` and loads only `data.csv` from the same origin.
+**Public URL:** https://justinksw.github.io/hk-site-jargon/
 
-## Local preview
+GitHub Pages serves the site from `docs/` on `main`. The app loads only `data.csv` from the same origin. Provenance files in the repository (`schema.md`, `sources.md`, `report.md`, `SUBSTANCE-REVIEW-v1.md`, `briefs/`, `mocks/`) are not fetched at runtime.
+
+## Local development
 
 From `docs/`:
 
@@ -12,6 +14,6 @@ From `docs/`:
 python3 -m http.server 4173
 ```
 
-Open the site root. Reproducible query parameters: `q`, `cat`, `char`, `term`, `id`, `sensitive`, `chars`.
+Open http://127.0.0.1:4173/. Query parameters: `q`, `cat`, `char`, `term`, `id`, `sensitive`, `chars`.
 
-Leave `data.csv` unchanged in this preview.
+Do not change `data.csv` without a substance review.
