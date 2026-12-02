@@ -1,4 +1,4 @@
-/* 香港地盤用語 — preview. Runtime fetches same-origin data.csv and nothing else. */
+/* 香港地盤用語 — runtime fetches same-origin data.csv and nothing else. */
 (() => {
   "use strict";
 

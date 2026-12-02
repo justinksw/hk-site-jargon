@@ -164,21 +164,6 @@ img, svg { display: block; }
   padding: 0;
 }
 
-.preview-banner {
-  margin: 0;
-  min-height: 1.75rem;
-  padding: 0.28rem max(var(--space-4), env(safe-area-inset-right)) 0.28rem max(var(--space-4), env(safe-area-inset-left));
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--ink);
-  color: var(--paper);
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.18em;
-  line-height: 1.2;
-}
-
 .site-header-inner {
   padding: var(--header-pad-y) max(var(--space-4), env(safe-area-inset-right)) var(--header-pad-y) max(var(--space-4), env(safe-area-inset-left));
 }
@@ -936,14 +921,7 @@ img, svg { display: block; }
 }
 
 @media (max-height: 430px) {
-  .preview-banner {
-    min-height: 1.35rem;
-    padding-top: 0.08rem;
-    padding-bottom: 0.08rem;
-    font-size: 0.6875rem;
-    letter-spacing: 0.12em;
-  }
-  .site-header-inner { padding-top: 0.15rem; }
+  .site-header-inner { padding-top: 0.3rem; padding-bottom: 0.3rem; }
   .brand-row { min-height: 2.4rem; }
   .about-panel { display: none !important; }
   .pane-list { padding-top: var(--space-2); padding-bottom: var(--space-4); }
